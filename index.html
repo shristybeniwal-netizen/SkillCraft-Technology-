@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 04 | To-Do Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="todo-app">
+    <section class="hero-panel">
+      <p class="tag">Task 04</p>
+      <h1>To-Do Web App</h1>
+      <p>Add, organize, edit, complete, and schedule tasks with date and time.</p>
+
+      <div class="summary">
+        <div><strong id="totalTasks">0</strong><span>Total</span></div>
+        <div><strong id="activeTasks">0</strong><span>Active</span></div>
+        <div><strong id="doneTasks">0</strong><span>Done</span></div>
+      </div>
+    </section>
+
+    <section class="todo-panel">
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Enter task title" required />
+        <input id="dateInput" type="datetime-local" />
+        <select id="priorityInput">
+          <option value="Low">Low Priority</option>
+          <option value="Medium" selected>Medium Priority</option>
+          <option value="High">High Priority</option>
+        </select>
+        <input id="categoryInput" type="text" placeholder="Category e.g. Study" />
+        <button class="btn primary" type="submit" id="submitBtn">Add Task</button>
+      </form>
+
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Search task..." />
+        <select id="filterInput">
+          <option value="all">All Tasks</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button class="btn danger" id="clearCompletedBtn" type="button">Clear Completed</button>
+      </div>
+
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
